@@ -1,16 +1,24 @@
-## Hi there 👋
 
-<!--
-**chathuraCJO/chathuraCJO** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Chathura Athauda 👋
 
-Here are some ideas to get you started:
+### Computer Science & Software Engineering Undergraduate
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm passionate about software development and modern technologies.
+
+## 💻 Languages & Tools
+
+[![My Skills](https://skillicons.dev/icons?i=html,css,js,python,java,react,nodejs,express,mongodb,mysql,firebase,git,github,figma,vscode&perline=5)](https://skillicons.dev)
+
+## 🚀 Projects
+- HVOLT - MERN Stack E-Commerce Platform
+- Mental Health Mobile App - UI/UX Design
+- Pet Companionship - Research Project
+
+## 📫 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin)](https://www.linkedin.com/in/chathura-athauda-507a33375)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-black?logo=github)](https://github.com/chathuraCJO)
+
+---
+⭐ Always Learning | Always Building
